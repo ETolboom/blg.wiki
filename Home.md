@@ -17,14 +17,4 @@ Welcome to the BLG wiki. Use the pages below to learn how the tool works, unders
 
 ---
 
-## Quick-start
-
-1. Install the back-end ([blg-py](https://github.com/ETolboom/blg-py)) and front-end ([blg-web](https://github.com/ETolboom/blg-web)).
-2. Upload a reference BPMN model and optionally a supplement PDF.
-3. Select the checks you want to include and configure them — this forms the **rubric**.
-4. Upload student submissions. BLG grades each one automatically.
-5. Export results as `.xlsx` or review them in the interface.
-
----
-
 > **Video walkthroughs** — *coming soon.*
