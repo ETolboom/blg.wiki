@@ -98,3 +98,9 @@ A behavioral rule only checks the elements it explicitly includes. Elements in t
 ## Cached Grading Results
 
 Once a submission has been graded, BLG caches the result on disk. If you change the rubric, modify a behavioral rule, or replace the reference model, **you must invalidate the cache** to re-grade existing submissions. The BLG interface does this automatically when the rubric is saved.
+
+---
+
+## Undo in workflows
+
+When working in the workflow editor, CTRL-Z (and similar actions), currently do not have any effect. For now, in case any breaking changes were made, the page can be reloaded such that the last saved state of the workflow can be loaded.
